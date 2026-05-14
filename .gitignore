@@ -1,0 +1,42 @@
+# Build output
+build/
+Debug/
+Release/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Binary output
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.obj
+*.d
+*.axf
+
+# VSCode temporary files
+.vscode/ipch/
+.vscode/.browse.c_cpp.db*
+.vscode/*.log
+
+# Keil generated files
+Listings/
+Objects/
+*.uvguix.*
+*.uvoptx
+*.dep
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+*.swp
