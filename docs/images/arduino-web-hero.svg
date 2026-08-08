@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620" role="img" aria-labelledby="title desc">
+  <title id="title">STM32 TB6612 PI closed-loop speed control</title>
+  <desc id="desc">A clean teal, navy and orange web hero inspired by modern electronics documentation sites, showing an STM32 control board, TB6612 driver, motor and encoder feedback.</desc>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fbfb"/>
+      <stop offset="0.58" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f7f6"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00a6a6"/>
+      <stop offset="1" stop-color="#007f86"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07969c"/>
+      <stop offset="1" stop-color="#006d75"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#00878f" opacity="0.13"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#005c63" flood-opacity="0.17"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#172b4d" flood-opacity="0.15"/>
+    </filter>
+    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#00878f"/>
+    </marker>
+    <style>
+      .sans { font-family: Inter, "Segoe UI", "Microsoft YaHei", Arial, sans-serif; }
+      .nav { font-size: 13px; font-weight: 700; fill: #4c6670; letter-spacing: 1px; }
+      .eyebrow { font-size: 15px; font-weight: 800; fill: #00878f; letter-spacing: 2px; }
+      .headline { font-size: 54px; font-weight: 780; fill: #172b4d; }
+      .copy { font-size: 18px; fill: #526870; }
+      .button { font-size: 14px; font-weight: 800; fill: #ffffff; }
+      .statValue { font-size: 20px; font-weight: 800; fill: #172b4d; }
+      .statLabel { font-size: 12px; fill: #6a7f86; }
+      .pin { font-size: 10px; font-weight: 750; fill: #d6ffff; }
+      .cardTitle { font-size: 13px; font-weight: 800; fill: #172b4d; }
+      .cardSub { font-size: 11px; fill: #607980; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="620" rx="30" fill="url(#page)"/>
+  <rect width="1440" height="620" rx="30" fill="url(#dots)"/>
+  <path d="M1000 -40 C1240 70 1280 240 1510 260 L1510 -40 Z" fill="#00878f" opacity="0.06"/>
+  <path d="M-80 550 C180 440 350 520 500 690 L-80 690 Z" fill="#e47128" opacity="0.06"/>
+
+  <g class="sans">
+    <!-- Web navigation -->
+    <g transform="translate(70 45)">
+      <rect x="0" y="0" width="42" height="42" rx="13" fill="url(#teal)"/>
+      <path d="M10 22 C14 10 23 13 27 22 C31 31 38 29 38 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="16" cy="22" r="2" fill="#fff"/>
+      <text x="56" y="18" font-size="15" font-weight="850" fill="#172b4d" letter-spacing="1.5">MOTOR</text>
+      <text x="56" y="36" font-size="14" font-weight="700" fill="#00878f" letter-spacing="3">CONTROL LAB</text>
+    </g>
+    <text x="755" y="72" class="nav">OVERVIEW</text>
+    <text x="870" y="72" class="nav">WIRING</text>
+    <text x="965" y="72" class="nav">CONTROL</text>
+    <text x="1072" y="72" class="nav">BUILD</text>
+    <rect x="1170" y="43" width="196" height="46" rx="23" fill="#172b4d"/>
+    <text x="1268" y="72" text-anchor="middle" class="button">VIEW ON GITHUB →</text>
+    <line x1="70" y1="113" x2="1370" y2="113" stroke="#d9e8e9" stroke-width="1"/>
+
+    <!-- Hero copy -->
+    <text x="76" y="184" class="eyebrow">CLOSED-LOOP SPEED CONTROL</text>
+    <text x="76" y="249" class="headline">让电机转速</text>
+    <text x="76" y="311" class="headline">精准跟随目标。</text>
+    <text x="78" y="354" class="copy">STM32F407 · TB6612 · Quadrature Encoder · PI</text>
+    <text x="78" y="385" class="copy">双向调速、串口命令与实时遥测，一套完整控制链路。</text>
+
+    <rect x="76" y="424" width="176" height="50" rx="25" fill="url(#teal)" filter="url(#smallShadow)"/>
+    <text x="164" y="455" text-anchor="middle" class="button">EXPLORE PROJECT</text>
+    <rect x="266" y="424" width="172" height="50" rx="25" fill="#fff" stroke="#00878f" stroke-width="2"/>
+    <text x="352" y="455" text-anchor="middle" font-size="14" font-weight="800" fill="#00878f">READ THE WIRING</text>
+
+    <g transform="translate(76 521)">
+      <text x="0" y="0" class="statValue">168 MHz</text>
+      <text x="0" y="22" class="statLabel">SYSTEM CLOCK</text>
+      <line x1="112" y1="-20" x2="112" y2="27" stroke="#cfdddd"/>
+      <text x="138" y="0" class="statValue">1560 CPR</text>
+      <text x="138" y="22" class="statLabel">ENCODER SCALE</text>
+      <line x1="275" y1="-20" x2="275" y2="27" stroke="#cfdddd"/>
+      <text x="301" y="0" class="statValue">115200</text>
+      <text x="301" y="22" class="statLabel">UART BAUD</text>
+    </g>
+
+    <!-- Hardware composition -->
+    <g filter="url(#shadow)">
+      <rect x="808" y="169" width="372" height="274" rx="30" fill="url(#board)"/>
+      <rect x="842" y="202" width="210" height="160" rx="12" fill="#0b3546" stroke="#56d6d6" stroke-width="2"/>
+      <rect x="881" y="225" width="132" height="114" rx="9" fill="#172b4d"/>
+      <circle cx="900" cy="244" r="4" fill="#e47128"/>
+      <text x="947" y="274" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">STM32F407</text>
+      <text x="947" y="299" text-anchor="middle" font-size="11" fill="#9de6e6">CORTEX-M4 · 168 MHz</text>
+      <path d="M862 214 V352 M1033 214 V352" stroke="#8ce4e0" stroke-width="2" stroke-dasharray="5 7" opacity="0.8"/>
+      <text x="1076" y="223" class="pin">PA0/PA1</text>
+      <text x="1076" y="252" class="pin">PA6 PWM</text>
+      <text x="1076" y="281" class="pin">PB0/PB1</text>
+      <text x="1076" y="310" class="pin">PB2 STBY</text>
+      <text x="1076" y="339" class="pin">PA2/PA3</text>
+      <rect x="826" y="380" width="336" height="39" rx="19" fill="#00666e"/>
+      <text x="994" y="405" text-anchor="middle" font-size="12" font-weight="750" fill="#caffff">TIM2 ENCODER · TIM3 PWM · TIM4 PI</text>
+    </g>
+
+    <g filter="url(#smallShadow)">
+      <rect x="1188" y="204" width="146" height="112" rx="18" fill="#ffffff" stroke="#cfe3e4" stroke-width="2"/>
+      <rect x="1223" y="224" width="76" height="50" rx="7" fill="#172b4d"/>
+      <text x="1261" y="246" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">TB6612</text>
+      <text x="1261" y="263" text-anchor="middle" font-size="9" fill="#88dddd">DRIVER A</text>
+      <text x="1261" y="298" text-anchor="middle" class="cardTitle">PWM + DIR</text>
+
+      <rect x="1194" y="362" width="140" height="105" rx="18" fill="#ffffff" stroke="#cfe3e4" stroke-width="2"/>
+      <circle cx="1264" cy="402" r="25" fill="#eef7f7" stroke="#00878f" stroke-width="3"/>
+      <text x="1264" y="410" text-anchor="middle" font-size="22" font-weight="850" fill="#00878f">M</text>
+      <text x="1264" y="448" text-anchor="middle" class="cardTitle">DC MOTOR</text>
+    </g>
+
+    <path d="M1178 258 H1183" stroke="#e47128" stroke-width="4" marker-end="url(#arrowTeal)"/>
+    <path d="M1264 316 V351" stroke="#00878f" stroke-width="3" marker-end="url(#arrowTeal)"/>
+    <path d="M1194 445 C1120 520 897 520 849 447" fill="none" stroke="#00878f" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrowTeal)"/>
+    <rect x="965" y="493" width="180" height="34" rx="17" fill="#fff4ed" stroke="#e47128"/>
+    <text x="1055" y="515" text-anchor="middle" font-size="11" font-weight="800" fill="#c85319">ENCODER FEEDBACK</text>
+
+    <rect x="794" y="134" width="143" height="32" rx="16" fill="#fff4ed" stroke="#e47128"/>
+    <circle cx="814" cy="150" r="5" fill="#e47128"/>
+    <text x="829" y="155" font-size="11" font-weight="800" fill="#c85319">LIVE CONTROL</text>
+  </g>
+</svg>
